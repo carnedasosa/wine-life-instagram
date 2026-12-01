@@ -29,6 +29,13 @@ Tre post a settimana (martedì, giovedì, sabato), ora italiana. Le immagini son
 | 23 | mer 28/10 ore 18:30 | Wine Life consiglia | 1 |
 | 24 | gio 29/10 ore 13:00 | Lo sapevi? | 1 |
 | 25 | ven 30/10 ore 18:30 | Vino in 30 secondi | 5 |
+| 30 | mar 01/12 ore 18:30 | Lo sapevi? | 5 |
+| 31 | mer 02/12 ore 18:30 | Un calice di pensieri | 1 |
+| 32 | gio 03/12 ore 18:30 | Vino in 30 secondi | 5 |
+| 33 | ven 04/12 ore 18:30 | Un calice di pensieri | 1 |
+| 34 | sab 05/12 ore 13:00 | Lo sapevi? | 1 |
+| 35 | dom 06/12 ore 19:00 | Wine Life consiglia | 1 |
+| 36 | lun 07/12 ore 18:30 | Un calice di pensieri | 1 |
 
 ## 01-certe-bottiglie · sab 31/10 ore 18:30
 
