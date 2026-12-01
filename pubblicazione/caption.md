@@ -437,3 +437,101 @@ Salvalo per la prossima cena.
 
 #winelife #nebbiolo #langhe #barolo #vinopiemontese
 ```
+
+## 30-extra-dry · mar 01/12 ore 18:30
+
+Immagini: `30-extra-dry-slide-1.jpg`, `30-extra-dry-slide-2.jpg`, `30-extra-dry-slide-3.jpg`, `30-extra-dry-slide-4.jpg`, `30-extra-dry-slide-5.jpg`
+
+```
+L'Extra Dry è più dolce del Brut.
+
+Sembra un controsenso, ma in etichetta conta lo zucchero per litro: Extra Brut da 0 a 6 grammi, Brut sotto i 12, Extra Dry tra 12 e 17. Più si sale, più la bollicina è morbida.
+
+Salvalo per scegliere lo spumante di Capodanno.
+
+#losapevi #spumante #capodanno #bollicine #winelife
+```
+
+## 31-tavole · mer 02/12 ore 18:30
+
+Immagini: `31-tavole-post.jpg`
+
+```
+Dicembre è il mese delle tavole più lunghe.
+
+Cene di lavoro, amici che tornano, parenti che non vedevi da un anno. Ogni volta si aggiunge una sedia, e la bottiglia passa di mano in mano.
+
+Manda questo post a chi siederà alla tua tavola quest'anno.
+
+#dicembre #tavola #vinoitaliano #calicedivino #winelife
+```
+
+## 32-moscato · gio 03/12 ore 18:30
+
+Immagini: `32-moscato-slide-1.jpg`, `32-moscato-slide-2.jpg`, `32-moscato-slide-3.jpg`, `32-moscato-slide-4.jpg`, `32-moscato-slide-5.jpg`
+
+```
+Moscato d'Asti, in 30 secondi: il vino del panettone.
+
+Dolce, profumato e con pochi gradi, sa di pesca e salvia. Nasce dal Moscato bianco nelle province di Asti, Cuneo e Alessandria. Servilo a 8–10 °C con il panettone o una crostata di frutta.
+
+Salvalo per il pranzo di Natale.
+
+#moscatodasti #panettone #natale #vinoitaliano #winelife
+```
+
+## 33-scelte · ven 04/12 ore 18:30
+
+Immagini: `33-scelte-post.jpg`
+
+```
+Le bottiglie più belle sono quelle scelte per qualcuno.
+
+Non serve che sia costosa. Conta che tu l'abbia presa pensando a chi l'avrebbe aperta, e a quella sera.
+
+Manda questo post a chi ti ha regalato una bottiglia che ricordi ancora.
+
+#regalidinatale #bottiglia #vinoitaliano #calicedivino #winelife
+```
+
+## 34-annata · sab 05/12 ore 13:00
+
+Immagini: `34-annata-post.jpg`
+
+```
+Un anno sull'etichetta vuol dire almeno l'85% di uve di quella vendemmia.
+
+È la regola europea: l'annata si può scrivere solo se quasi tutto il vino viene da quell'anno. Il restante 15%, al massimo, può arrivare da altre annate.
+
+Salvalo e ricordalo la prossima volta che leggi un'etichetta.
+
+#losapevi #annata #etichetta #vinoitaliano #winelife
+```
+
+## 35-montepulciano · dom 06/12 ore 19:00
+
+Immagini: `35-montepulciano-post.jpg`
+
+```
+Cosa aprire con la pasta al sugo? Un Montepulciano d'Abruzzo.
+
+È un rosso morbido e fruttato, sa di prugna e marasca. Il nome inganna: è quello del vitigno e non c'entra niente con il paese toscano di Montepulciano. Servilo a 16–18 °C.
+
+Mandalo a chi stasera mette su l'acqua per la pasta.
+
+#montepulciano #abruzzo #pastaalsugo #vinoitaliano #winelife
+```
+
+## 36-mezzanotte · lun 07/12 ore 18:30
+
+Immagini: `36-mezzanotte-post.jpg`
+
+```
+Il brindisi più bello non è quello di mezzanotte.
+
+È quello di una sera qualunque, quando nessuno se l'aspetta e qualcuno alza il bicchiere e dice solo "a noi". Dicembre ne è pieno, se fai attenzione.
+
+Scrivi qui sotto a chi va il tuo prossimo brindisi.
+
+#brindisi #dicembre #vinoitaliano #calicedivino #winelife
+```
