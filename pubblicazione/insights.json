@@ -1,14 +1,27 @@
 {
   "versione": 1,
-  "letto_il": "2026-12-03T12:15:26Z",
+  "letto_il": "2026-12-03T17:46:40Z",
   "account": {
     "username": "winee.life",
     "follower": 5,
     "seguiti": 6,
-    "post": 54
+    "post": 55
   },
   "insights": "ok",
   "post": [
+    {
+      "media_id": "18392917735235412",
+      "permalink": "https://www.instagram.com/p/DgfsrZBI8p1/",
+      "pubblicato_il": "2026-12-03T17:46:19+0000",
+      "tipo": "FEED",
+      "like": 0,
+      "commenti": 0,
+      "copertura": 0,
+      "visualizzazioni": 0,
+      "salvataggi": 0,
+      "condivisioni": 0,
+      "interazioni": 0
+    },
     {
       "media_id": "18143399599711628",
       "permalink": "https://www.instagram.com/p/DgeP5J_joJT/",
@@ -42,8 +55,8 @@
       "tipo": "REELS",
       "like": 1,
       "commenti": 0,
-      "copertura": 8,
-      "visualizzazioni": 7,
+      "copertura": 9,
+      "visualizzazioni": 8,
       "salvataggi": 0,
       "condivisioni": 0,
       "interazioni": 1
