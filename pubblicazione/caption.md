@@ -542,3 +542,101 @@ Scrivi qui sotto a chi va il tuo prossimo brindisi.
 
 #brindisi #dicembre #vinoitaliano #calicedivino #winelife
 ```
+
+## 37-lambrusco · mar 08/12 ore 18:30
+
+Immagini: `37-lambrusco-slide-1.jpg`, `37-lambrusco-slide-2.jpg`, `37-lambrusco-slide-3.jpg`, `37-lambrusco-slide-4.jpg`, `37-lambrusco-slide-5.jpg`
+
+```
+Lambrusco, in 30 secondi: il rosso con le bollicine.
+
+Non è una sola uva ma una famiglia di vitigni, tra Modena, Reggio Emilia, Parma e Mantova. Frizzante, sa di fragola e viola: il Sorbara è chiaro e delicato, il Grasparossa scuro e più deciso. Servilo fresco, a 10–14 °C, con cotechino, zampone e salumi.
+
+Salvalo per il cenone.
+
+#lambrusco #emiliaromagna #cotechino #vinoitaliano #winelife
+```
+
+## 38-occasione · mer 09/12 ore 18:30
+
+Immagini: `38-occasione-post.jpg`
+
+```
+La bottiglia buona non aspetta un'occasione. La crea.
+
+Quella che tieni da parte da mesi per il giorno giusto. Basta aprirla un martedì qualunque, con le persone giuste, e il giorno giusto diventa quello.
+
+Manda questo post a chi ha una bottiglia che aspetta da troppo.
+
+#bottiglia #occasioni #vinoitaliano #calicedivino #winelife
+```
+
+## 39-solfiti · gio 10/12 ore 13:00
+
+Immagini: `39-solfiti-post.jpg`
+
+```
+Sopra i 10 milligrammi per litro, l'etichetta deve dire «contiene solfiti».
+
+È la regola europea sugli allergeni. E una piccola quantità si forma da sola durante la fermentazione: per questo sulle bottiglie leggi «senza solfiti aggiunti», non «senza solfiti».
+
+Salvalo per la prossima etichetta che leggi.
+
+#losapevi #solfiti #etichetta #vinoitaliano #winelife
+```
+
+## 40-chi-cera · ven 11/12 ore 18:30
+
+Immagini: `40-chi-cera-post.jpg`
+
+```
+Del vino ci si dimentica. Di chi c'era, mai.
+
+Il nome sull'etichetta svanisce in fretta. Restano la tavola, le risate, chi ti sedeva accanto quella sera.
+
+Manda questo post a chi c'era.
+
+#ricordi #tavola #vinoitaliano #calicedivino #winelife
+```
+
+## 41-lacrime · sab 12/12 ore 18:30
+
+Immagini: `41-lacrime-slide-1.jpg`, `41-lacrime-slide-2.jpg`, `41-lacrime-slide-3.jpg`, `41-lacrime-slide-4.jpg`, `41-lacrime-slide-5.jpg`
+
+```
+Le lacrime nel bicchiere non dicono se il vino è buono.
+
+Quelle gocce che scendono lungo il vetro nascono dall'alcol che evapora: si chiama effetto Marangoni, dal fisico italiano che lo studiò nell'Ottocento. Più gradi, di solito più lacrime. Sulla qualità, invece, non dicono niente.
+
+Salvalo per la prossima volta che qualcuno fa girare il bicchiere.
+
+#losapevi #lacrimedelvino #degustazione #vinoitaliano #winelife
+```
+
+## 42-negli-occhi · dom 13/12 ore 18:30
+
+Immagini: `42-negli-occhi-post.jpg`
+
+```
+Si brinda guardandosi negli occhi. Il resto può aspettare.
+
+Il telefono, la foto, il discorso preparato. Un brindisi dura due secondi, e sono due secondi in cui ci si guarda davvero.
+
+Scrivi qui sotto con chi farai il prossimo.
+
+#brindisi #dicembre #vinoitaliano #calicedivino #winelife
+```
+
+## 43-aglianico · lun 14/12 ore 19:00
+
+Immagini: `43-aglianico-post.jpg`
+
+```
+La bottiglia da portare al pranzo di Natale? Un Aglianico.
+
+È il grande rosso del Sud, di casa in Campania e in Basilicata: lo trovi come Taurasi o Aglianico del Vulture. Deciso, sa di amarena e prugna, e sta benissimo con arrosti e brasati.
+
+Mandalo a chi porta il vino quest'anno.
+
+#aglianico #pranzodinatale #taurasi #vinoitaliano #winelife
+```
