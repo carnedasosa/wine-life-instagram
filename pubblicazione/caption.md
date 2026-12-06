@@ -622,9 +622,9 @@ Si brinda guardandosi negli occhi. Il resto può aspettare.
 
 Il telefono, la foto, il discorso preparato. Un brindisi dura due secondi, e sono due secondi in cui ci si guarda davvero.
 
-Scrivi qui sotto con chi farai il prossimo.
+Manda questo post a chi ti guarda sempre negli occhi.
 
-#brindisi #dicembre #vinoitaliano #calicedivino #winelife
+#cincin #sguardi #stareinsieme #vinoitaliano #winelife
 ```
 
 ## 43-aglianico · lun 14/12 ore 19:00
